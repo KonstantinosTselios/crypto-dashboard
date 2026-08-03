@@ -64,7 +64,7 @@ VALUES
 ('SOL', 'Solana', 'SOLUSDT', 'https://konstantinostselios.github.io/crypto-images/images/SOL.png'),
 ('ADA', 'Cardano', 'ADAUSDT', 'https://konstantinostselios.github.io/crypto-images/images/ADA.png'),
 ('DOGE', 'Dogecoin', 'DOGEUSDT', 'https://konstantinostselios.github.io/crypto-images/images/DOGE.png'),
-('TON', 'Toncoin', 'TONUSDT', 'https://konstantinostselios.github.io/crypto-images/images/TON.png'),
+('SUI', 'Sui', 'SUIUSDT', 'https://konstantinostselios.github.io/crypto-images/images/SUI.png'),
 ('TRX', 'TRON', 'TRXUSDT', 'https://konstantinostselios.github.io/crypto-images/images/TRX.png'),
 ('AVAX', 'Avalanche', 'AVAXUSDT', 'https://konstantinostselios.github.io/crypto-images/images/AVAX.png')
 ON CONFLICT (symbol) DO NOTHING;
